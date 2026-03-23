@@ -1,0 +1,86 @@
+// ─── ET CONCIERGE — GLOBAL STYLES ───────────────────────────────────────────
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap');
+
+:root {
+  --bg:          #0a0b0d;
+  --bg2:         #111318;
+  --bg3:         #181c22;
+  --bg4:         #1e232b;
+  --surface:     #232830;
+  --surface2:    #2a3040;
+  --border:      rgba(255,255,255,0.07);
+  --border2:     rgba(255,255,255,0.12);
+
+  --gold:        #c9a84c;
+  --gold2:       #e8c56a;
+  --gold3:       #f5d98b;
+  --gold-dim:    rgba(201,168,76,0.15);
+  --gold-dim2:   rgba(201,168,76,0.08);
+
+  --text:        #f0ede8;
+  --text2:       #9ba3b0;
+  --text3:       #5c6470;
+
+  --green:       #3ec97a;
+  --green-dim:   rgba(62,201,122,0.1);
+  --red:         #e05252;
+  --red-dim:     rgba(224,82,82,0.1);
+  --blue:        #4a8fff;
+  --blue-dim:    rgba(74,143,255,0.1);
+
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body:    'DM Sans', system-ui, sans-serif;
+  --font-mono:    'DM Mono', monospace;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+// ─── SCROLLBAR ───────────────────────────────────────────────────────────────
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--bg4); border-radius: 2px; }
+
+// ─── ANIMATIONS ──────────────────────────────────────────────────────────────
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.3; }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes typingAnim {
+  0%, 60%, 100% { opacity: 0.2; transform: translateY(0); }
+  30%           { opacity: 1;   transform: translateY(-3px); }
+}
+
+@keyframes shimmer {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.5; }
+}
+
+// ─── UTILITY ─────────────────────────────────────────────────────────────────
+.font-display { font-family: var(--font-display); }
+.font-mono    { font-family: var(--font-mono); }
+.text-gold    { color: var(--gold2); }
+.text-green   { color: var(--green); }
+.text-red     { color: var(--red); }
+.text-blue    { color: var(--blue); }
+.text-muted   { color: var(--text2); }
+.text-dim     { color: var(--text3); }
